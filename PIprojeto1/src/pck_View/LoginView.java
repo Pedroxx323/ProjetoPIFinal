@@ -129,18 +129,16 @@ public class LoginView extends javax.swing.JFrame {
         
         // Mensagem de sucesso
         javax.swing.JOptionPane.showMessageDialog(null, "Bem-vindo ao Sistema!");
-        
-        // --- AQUI VAMOS ABRIR A TELA PRINCIPAL DEPOIS ---
-        // Por enquanto vamos só fechar esta tela
-        // TelaPrincipal principal = new TelaPrincipal();
-        // principal.setVisible(true);
+
+        MenuView principal = new MenuView();
+        principal.setVisible(true);
         
         this.dispose(); 
         
     } else {
-        // Mensagem de erro
+
         javax.swing.JOptionPane.showMessageDialog(null, "Usuário ou Senha inválidos!");
-    }        // TODO add your handling code here:
+    }        
     }//GEN-LAST:event_btnEntrarActionPerformed
 
     private void txtLoginActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_txtLoginActionPerformed
